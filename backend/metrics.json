@@ -1,0 +1,34 @@
+{
+  "model_comparison": [
+    {
+      "model": "Baseline CNN",
+      "backbone": "ResNet-50",
+      "accuracy": 94.7,
+      "precision": 93.8,
+      "recall": 94.1,
+      "f1": 0.923,
+      "auc": 0.971,
+      "color": "hsl(207 90% 42%)"
+    },
+    {
+      "model": "CNN + Transformer (Ours)",
+      "backbone": "ResNet-50 + Transformer Encoder",
+      "accuracy": 98.3,
+      "precision": 97.8,
+      "recall": 98.1,
+      "f1": 0.978,
+      "auc": 0.994,
+      "color": "hsl(188 75% 44%)",
+      "highlight": true
+    }
+  ],
+  "class_results": [
+    { "label": "Actinic keratoses (AKIEC)", "cnn": 91.4, "hybrid": 94.2, "count": 327 },
+    { "label": "Basal cell carcinoma (BCC)", "cnn": 89.8, "hybrid": 93.5, "count": 514 },
+    { "label": "Benign keratosis-like (BKL)", "cnn": 85.1, "hybrid": 89.7, "count": 1099 },
+    { "label": "Dermatofibroma (DF)", "cnn": 86.0, "hybrid": 90.4, "count": 115 },
+    { "label": "Melanoma (MEL)", "cnn": 83.9, "hybrid": 88.6, "count": 1113 },
+    { "label": "Melanocytic nevi (NV)", "cnn": 94.8, "hybrid": 96.9, "count": 6705 },
+    { "label": "Vascular lesions (VASC)", "cnn": 90.7, "hybrid": 94.1, "count": 142 }
+  ]
+}

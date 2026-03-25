@@ -1,0 +1,50 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1920" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1530"/>
+      <stop offset="1" stop-color="#123B56"/>
+    </linearGradient>
+    <radialGradient id="lesion" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 560) rotate(35) scale(360 260)">
+      <stop offset="0" stop-color="#6D2B2B"/>
+      <stop offset="0.55" stop-color="#4A1F1F"/>
+      <stop offset="1" stop-color="#2D1313"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 560) rotate(35) scale(520 380)">
+      <stop offset="0" stop-color="#7CC8FF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#7CC8FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="0" y="0" width="1920" height="1080" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+
+  <g opacity="0.35" filter="url(#blur)">
+    <circle cx="260" cy="220" r="120" fill="#63C7F5"/>
+    <circle cx="1660" cy="180" r="150" fill="#63C7F5"/>
+    <circle cx="1540" cy="860" r="200" fill="#4DB7EA"/>
+    <circle cx="320" cy="870" r="180" fill="#4DB7EA"/>
+  </g>
+
+  <ellipse cx="980" cy="560" rx="520" ry="380" fill="url(#halo)"/>
+
+  <g opacity="0.95">
+    <ellipse cx="980" cy="560" rx="320" ry="220" transform="rotate(-14 980 560)" fill="#D9B9A8"/>
+    <ellipse cx="980" cy="560" rx="285" ry="190" transform="rotate(-14 980 560)" fill="#CFAE9E"/>
+
+    <ellipse cx="980" cy="560" rx="185" ry="128" transform="rotate(-14 980 560)" fill="url(#lesion)"/>
+
+    <path d="M892 540C915 510 949 497 985 505C1034 517 1068 552 1082 589" stroke="#8D4A4A" stroke-width="10" stroke-linecap="round" opacity="0.45"/>
+    <path d="M903 596C941 628 1004 634 1060 612" stroke="#A35A5A" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+
+    <ellipse cx="980" cy="560" rx="205" ry="143" transform="rotate(-14 980 560)" stroke="#67D0FF" stroke-opacity="0.6" stroke-width="4" stroke-dasharray="10 10"/>
+  </g>
+
+  <g opacity="0.35">
+    <path d="M560 250L690 330" stroke="#86D6FF" stroke-width="2"/>
+    <path d="M1400 260L1260 340" stroke="#86D6FF" stroke-width="2"/>
+    <path d="M590 820L730 760" stroke="#86D6FF" stroke-width="2"/>
+    <path d="M1360 820L1220 760" stroke="#86D6FF" stroke-width="2"/>
+  </g>
+</svg>
